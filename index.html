@@ -14,7 +14,7 @@
         <h1>
             layla's websites!!
         </h1>
-        <p><i><span id="counter">loading</span> hits, last updated: 14th june 2026, <b>still niche</b></i></p>
+        <p><i><span id="counter">loading</span> hits, last updated: 26th december 2026, <b>still niche</b></i></p>
         <br><br><br><br>
         <h2>
             all my urls in one place !
@@ -48,18 +48,6 @@
             intersting details on it :) if your looking for a site or project youll find it here!
         </p>
 		<p><i><span id="counter-laylasaunders.co.uk">loading</span> views</i></p>
-		<h2>
-            <a href="https://girlcroosh.com">girlcroosh.com</a>
-        </h2>
-        <h3>
-            girl croosh
-        </h3>
-        <p>
-            <b>this is girl croosh!</b> its a niche reference from bojack horseman that i recreated because i 
-			have too much free time, if you're interested click on the icon or click about in the footer and it 
-			will explain both the fake and the real backstory of the site! its very niche though!! <3
-        </p>
-		<p><i><span id="counter-girlcroosh.com">loading</span> views</i></p>
         <h2>
             <a href="https://4k.lc">4k.lc</a>
         </h2>
@@ -77,6 +65,30 @@
             them anywhere else so this and my photos app are the main homes of my photography
         </p>
 		<p><i><span id="counter-4k.lc">loading</span> views</i></p>
+		<h2>
+            <a href="https://muse.layla.lol">muse.layla.lol</a>
+        </h2>
+        <h3>
+            things twin made
+        </h3>
+        <p>
+            <b>this is where my muse, twin, puts the little websites it makes!</b> twin can make
+            sites under this domain whenever it wants, and this page is the index of them all :)
+            very niche, very new, expect more soon !!
+        </p>
+		<p><i><span id="counter-muse.layla.lol">loading</span> views</i></p>
+		<h2>
+            <a href="https://girlcroosh.com">girlcroosh.com</a>
+        </h2>
+        <h3>
+            girl croosh
+        </h3>
+        <p>
+            <b>this is girl croosh!</b> its a niche reference from bojack horseman that i recreated because i 
+			have too much free time, if you're interested click on the icon or click about in the footer and it 
+			will explain both the fake and the real backstory of the site! its very niche though!! <3
+        </p>
+		<p><i><span id="counter-girlcroosh.com">loading</span> views</i></p>
 		<!--<h2>
             <a href="https://layla.fyi">layla.fyi</a>
         </h2>
@@ -326,6 +338,16 @@ fetch("https://counter.silly-7f7.workers.dev/value/template.layla.lol")
     .catch(err => {
     console.error(err);
     document.getElementById("counter-template.layla.lol").textContent = "—";
+    });
+
+fetch("https://muse-counter.silly-7f7.workers.dev/value/muse.layla.lol/")
+    .then(res => res.json())
+    .then(data => {
+    document.getElementById("counter-muse.layla.lol").textContent = data.count;
+    })
+    .catch(err => {
+    console.error(err);
+    document.getElementById("counter-muse.layla.lol").textContent = "—";
     });
 </script>
 </html>
